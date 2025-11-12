@@ -1,0 +1,222 @@
+html, body {
+  background: #ffc6c7;
+  font-family: 'Ubuntu';
+}
+.navegacion{
+  margin-top: 0;
+  font-size: larger;
+  display: block;
+  position: fixed;
+  left:0;
+  top:0;
+  right:0;
+}
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 10;
+  overflow: hidden;
+  background-color: rgb(59, 44, 44);
+}
+
+li {
+  float: left;
+  background-color: rgb(175, 123, 123);
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover:not(.active) {
+  font-size: 1.25rem;
+    padding: .5rem 1rem;
+    border-radius:  0.3125rem;
+    text-decoration: none;
+    background-color: palevioletred;
+    color:white;
+    transition: background .3s linear;
+}
+
+
+.active {
+  background-color: #4CAF50;
+}
+
+h2{
+  font-family: 'Merriweather', serif;
+  font-size: 70px;
+  text-transform: uppercase;
+  text-align: center;
+  color: rgb(143, 31, 31);
+  margin-top: 0;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9,
+   0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3),
+   0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+}
+
+h1 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-align: center;
+  color: rgb(143, 31, 31);
+  margin-top: 0;
+  padding-top: -30px;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9,
+   0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3),
+    0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+}
+  
+
+p {
+  font-family: 'Libre Baskerville', serif;
+  text-align: center;
+  color:black;
+  font-size: 16px;
+  margin-top: -20px;
+  text-transform: uppercase;
+
+}
+
+
+.buscar {
+  text-align: center;
+}
+.buscar-bar {
+  border: 1px solid rgb(236, 130, 8);
+  padding: 5px;
+  height: 20px;
+  margin-left: 80px;
+  width: 200px;
+  outline: none;
+  display: center;
+   
+}
+  and:focus {
+    border: 1px solid light;
+  }
+
+
+.buscar-btn {
+  position: absolute;  
+  width: 30px;
+  height: 32px;
+  border: 1px solid rgb(202, 119, 198);;
+  background: rgb(202, 119, 198);
+  text-align: center;
+  color: white;
+  cursor: pointer;
+  font-size: 1em;
+  outline: none;
+}
+  and:hover {
+    background: white;
+    border: 1px solid white;
+    color: rgb(216, 133, 212);
+    transition: all .2s ease;
+}
+
+
+
+
+.caja {
+  width: 350px;
+  height: 100%;
+  max-height: 500px;
+  min-height: 450px;
+  background: #faeee7;
+  border-radius: 20px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 30px 50px;
+}
+
+.caja_boton{
+  width: 350px;
+  height: 100%;
+  padding: 60px;
+  margin-top: -70px;
+  display: flex;
+  margin-left: 20px;
+  
+}
+
+.caja-boton{
+  width: 350px;
+  height: 100%;
+  padding: 60px;
+  margin-top: -70px;
+  display: flex;
+  margin-left: -10px;
+  margin-right: -10px;
+  
+}
+
+.boton {
+  font-family: 'Hanuman', serif;
+  display: block;
+  position: relative;
+  background-color: #da9a9b;
+  background-color: #d3585a;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  height: 50px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  line-height: 50px;
+  font-size: 18px;
+  padding: 0 70px;
+  white-space: nowrap;
+  margin-top: -20px;
+  transition: .5s ease;
+  overflow: hidden;
+}
+
+  
+  and:before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 100px;
+    background: white;
+    bottom: -25px;
+    left: 0;
+    border: 2px solid white;
+    transform: translateX(-50px) rotate(45deg);
+    transition: transform .5s ease;
+}
+  
+  and:hover {
+    background: transparent;
+    border-color: rgb(27, 44, 204);
+}  
+    and:before {
+      transform: translateX(250px) rotate(45deg);
+}
+
+@media (max-width:520px){
+
+  #menu ul {
+  display: none;
+}
+ 
+#menu:target ul {
+      display: block;
+flex-direction: column;
+width:100%;
+  }
+}
+
+
